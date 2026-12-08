@@ -1,137 +1,40 @@
 #EXTM3U url-tvg=https://iptv-org.github.io/epg/guides/mx/gatotv.com.epg.xml 
 
 
-#EXTINF:-1 tvg-id=""  N8| USA
+#EXTINF:-1  tvg-logo=https://imgur.com/1x5HFhI.png" tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
+#EXTVLCOPT:network-caching=1000 
+http://38.19.41.46:8081/DEPELICULA/index.m3u8
+
+
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/7ecgGIG.png" tvg-id="8NTV.mx@SD" group-title="Mx",Canal 8.1|8NTV
 #EXTVLCOPT:network-caching=1000 
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
-
 #EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|Sonora
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
-#EXTVLCOPT:network-caching=1000
-https://fl1.moveonjoy.com/Sony_Movie_Channel/index.m3u8
 
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
-http://38.19.41.46:8081/DEPELICULA/index.m3u8
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
-http://181.119.66.28:8081/DE-PELICULA/index.m3u8
-#EXTINF:-1 tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
-http://209.14.115.253:8081/DE-PELICULA/index.m3u8
 
-US: USA VIP
-
-#EXTINF:-1 tvg-logo="https://imgur.com/lH0u4Yp.png" tvg-id="ESPN.us" channel-id="ESPN.us" tvg-name="Espn Sec Network"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",Espn Sec Network| HD 720p
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://openapis.col.gob.mx/API_PU/img/logomin.jpg" group-title="Local MX",Canal 12.1 Colima | HD
 #EXTVLCOPT:network-caching=1000 
-http://mag.you24.online:8080/hiyk4qx9i5/df5ztup5ss/32382
+http://190.122.96.187:8888/http/002
+#EXTINF:-1 tvg-id="" tvg-name="tvg-logo="https://cvharborfest.com/wp-content/uploads/2019/07/TELEVISA-CALIFORNIAS-300x270.png" group-title="Local MX",Canal 12 Televis Californias (XETW-TDT)| HD
+#EXTVLCOPT:network-caching=1000
+http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCjwXjnO3BGePtB7gSKEpoqA/live
 
-#EXTINF:-1 tvg-logo="https://imgur.com/wEaTomx.png" tvg-id="sundance.us" channel-id="sundance.us" tvg-name="Sundance"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",SUNDANCE|HD 720p
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://openapis.col.gob.mx/API_PU/img/logomin.jpg" group-title="Local MX",Canal 12.1 Colima TV | HD
+#EXTVLCOPT:network-caching=1000
+https://5ca9af4645e15.streamlock.net:443/canal11/videocanal11/playlist.m3u8?PlaylistM3UCL
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://wwitv.com/tvlogos/b7091.jpg" group-title="Local MX",Canal 12.1 Televisa Sonora XHAK | HD
 #EXTVLCOPT:network-caching=1000 
-http://mag.you24.online:8080/hiyk4qx9i5/df5ztup5ss/676927
+http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=MmUtSRAiUOU
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/oyJEIIM.png" tvg-id="hbo.us" channel-id="hbo.us" tvg-name="HBO"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",HBO|HD 720p
-#EXTVLCOPT:network-caching=1000 
-http://168.90.221.3:8000/play/a024/index.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/BSyoVGF.png" tvg-id="BEIN.us" channel-id="BEIN.us" tvg-name="BEIN Movies"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",BEINMovies|HD 720p
-#EXTVLCOPT:network-caching=1000 
-http://2793ab0b.rossteleccom.net/iptv/ZM82R8Q56CA5D9/6877/index.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/wbkCZXk.png" tvg-id="AMC.us" channel-id="AMC.us" tvg-name="AMC Presents"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",AMC East | HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://amc-amcpresents-1.imdbtv.wurl.com/manifest/playlist.m3u8
-
-#EXTINF:-1 tvg-logo=".png" tvg-id="AWE.us" channel-id="AWE.us" tvg-name="AWE"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",AWE | HD 720p
-#EXTVLCOPT:network-caching=1000 
-http://n1.klowdtv.net/live1/awe_720p/chunks.m3u8
-
-#EXTINF:-1 tvg-logo=".png" tvg-id="AWEEncore.us" channel-id="AWEEncore.us" tvg-name="AWE Encore"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",AWE Encore| HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://aweencore-vizio.amagi.tv/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/KHbOEa9.png" tvg-id="Bravo.us" channel-id="Bravo.us" tvg-name="Bravo"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",Bravo |HD 720p
-#EXTVLCOPT:network-caching=1000 
-http://stariptv.org:8080/hakim2021/123456/148450
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/WDP6Wvx.png" tvg-id="TNT.us" tvg-name="TNT US" channel-id="TNT.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TNT East | HD 720p
-#EXTVLCOPT:network-caching=1000
-https://tve-live-lln.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/EhmW1DA.png" tvg-id="TNTwest.us" tvg-name="TNT US" channel-id="TNTwest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TNT West | HD 720p
-#EXTVLCOPT:network-caching=1000
-https://tve-live-lln.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/c48rQAp.png" tvg-id="TCMEast.us" tvg-name="TCM US" channel-id="TCMEast.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TCM East | HD 720p
-#EXTVLCOPT:network-caching=1000
-https://tve-live-lln.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/peeVZIi.png" tvg-id="TCMWest.us" tvg-name="TCM US" channel-id="TCMWest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TCM West | HD 720p
-#EXTVLCOPT:network-caching=1000
-https://tve-live-lln.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/xP3WAfj.png" tvg-id="TBSEast.us" tvg-name="TBS US" channel-id="TBSEast.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TBS East | HD 720p
-#EXTVLCOPT:network-caching=1000
-https://tve-live-lln.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/z84s0DS.png" tvg-id="TBSWest.us" tvg-name="TBS US" channel-id="TBSWest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TBS West| HD 720p
-#EXTVLCOPT:network-caching=1000
-https://tve-live-lln.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/sgvQzH0.png" tvg-id=".us" tvg-name="Hallmark Movies and More HD" channel-id="TBSWest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",Hallmark Movies and More|HD 720p
-#EXTVLCOPT:network-caching=1000
-https://dai2.xumo.com/amagi_hls_data_xumo1212A-rokuhallmark/CDN/playlist.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/bFrJb6D.png" tvg-id="VH1.us" tvg-name="VH1" channel-id="VH1.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",VH1 Italy|HD 720p
-#EXTVLCOPT:network-caching=1000
-https://content.uplynk.com/channel/36953f5b6546464590d2fcd954bc89cf.m3u8
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/1IeD0uo.png" tvg-id="cmt.us" tvg-name="CMT Music" channel-id="CMT.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",CMT Music|HD 720p
-#EXTVLCOPT:network-caching=1000
-http://pluto-live.plutotv.net/egress/chandler/pluto01/live/VIACBS08/master.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/dgSTCcc.png" tvg-id="mtv.us" tvg-name="MTV Russia" channel-id="MTV.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",MTV Russia|HD 720p
-#EXTVLCOPT:network-caching=1000
-http://mfe.cliptv.az/dash/MTV_Russian_SD.ism/playlist.mpd
-
-#EXTINF:-1 tvg-logo="https://imgur.com/EpzVunn.png" tvg-id="mtv.us" tvg-name="MTV Russia" channel-id="MTV.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",MTV|HD 720p
-#EXTVLCOPT:network-caching=1000
-http://190.60.37.69:8015/play/a00j/index.m3u8
-
-
-#EXTINF:-1 tvg-logo=".png" tvg-id="mtv.us" tvg-name="Mtv Le" channel-id="MTV.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",MTV Lebanon|HD 720p
-#EXTVLCOPT:network-caching=1000
-https://clvod.itworkscdn.net/mtvvod/smil:itwfcdn/mtvlebanon/1140335-WL1815w9C601Qf6.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/jg2WGvJ.png" group-title="Cartoon Netwok",Cartoon Network
-https://imgur.com/jg2WGvJ.png
-
-
-#EXTINF:-1 tvg-logo="https://imgur.com/jg2WGvJ.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://tve-live-lln.warnermediacdn.com/hls/live/2023180/toonwest/slate/VIDEO_0_3564000.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/gJHgp46.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
-#EXTVLCOPT:network-caching=1000 
-http://myhosting.one:8080/arsenal1/arsenal1/261193
-
-#EXTINF:-1 tvg-logo="https://imgur.com/Bqx1ttw.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://playout.cdn.cartoonnetwork.com.br/playout_02/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/zg0hfdS.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://playout.cdn.cartoonnetwork.com.br/playout_03/playlist.m3u8
 
 // US: ION PLus
 
@@ -769,7 +672,116 @@ http://wlngstudiowebcam.srfms.com:1935/wlngstudiowebcam/livestream/playlist.m3u8
 https://worcester.vod.castus.tv/live/ch1.m3u8
 
 
+US: USA VIP
 
+#EXTINF:-1 tvg-logo="https://imgur.com/lH0u4Yp.png" tvg-id="ESPN.us" channel-id="ESPN.us" tvg-name="Espn Sec Network"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",Espn Sec Network| HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://mag.you24.online:8080/hiyk4qx9i5/df5ztup5ss/32382
+
+#EXTINF:-1 tvg-logo="https://imgur.com/wEaTomx.png" tvg-id="sundance.us" channel-id="sundance.us" tvg-name="Sundance"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",SUNDANCE|HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://mag.you24.online:8080/hiyk4qx9i5/df5ztup5ss/676927
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/oyJEIIM.png" tvg-id="hbo.us" channel-id="hbo.us" tvg-name="HBO"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",HBO|HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://168.90.221.3:8000/play/a024/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/BSyoVGF.png" tvg-id="BEIN.us" channel-id="BEIN.us" tvg-name="BEIN Movies"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",BEINMovies|HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://2793ab0b.rossteleccom.net/iptv/ZM82R8Q56CA5D9/6877/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/wbkCZXk.png" tvg-id="AMC.us" channel-id="AMC.us" tvg-name="AMC Presents"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",AMC East | HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://amc-amcpresents-1.imdbtv.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-logo=".png" tvg-id="AWE.us" channel-id="AWE.us" tvg-name="AWE"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",AWE | HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://n1.klowdtv.net/live1/awe_720p/chunks.m3u8
+
+#EXTINF:-1 tvg-logo=".png" tvg-id="AWEEncore.us" channel-id="AWEEncore.us" tvg-name="AWE Encore"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",AWE Encore| HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://aweencore-vizio.amagi.tv/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/KHbOEa9.png" tvg-id="Bravo.us" channel-id="Bravo.us" tvg-name="Bravo"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",Bravo |HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://stariptv.org:8080/hakim2021/123456/148450
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/WDP6Wvx.png" tvg-id="TNT.us" tvg-name="TNT US" channel-id="TNT.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TNT East | HD 720p
+#EXTVLCOPT:network-caching=1000
+https://tve-live-lln.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/EhmW1DA.png" tvg-id="TNTwest.us" tvg-name="TNT US" channel-id="TNTwest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TNT West | HD 720p
+#EXTVLCOPT:network-caching=1000
+https://tve-live-lln.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/c48rQAp.png" tvg-id="TCMEast.us" tvg-name="TCM US" channel-id="TCMEast.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TCM East | HD 720p
+#EXTVLCOPT:network-caching=1000
+https://tve-live-lln.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/peeVZIi.png" tvg-id="TCMWest.us" tvg-name="TCM US" channel-id="TCMWest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TCM West | HD 720p
+#EXTVLCOPT:network-caching=1000
+https://tve-live-lln.warnermediacdn.com/hls/live/2023187/tcmwest/noslate/VIDEO_1_5128000.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/xP3WAfj.png" tvg-id="TBSEast.us" tvg-name="TBS US" channel-id="TBSEast.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TBS East | HD 720p
+#EXTVLCOPT:network-caching=1000
+https://tve-live-lln.warnermediacdn.com/hls/live/2023172/tbseast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/z84s0DS.png" tvg-id="TBSWest.us" tvg-name="TBS US" channel-id="TBSWest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",TBS West| HD 720p
+#EXTVLCOPT:network-caching=1000
+https://tve-live-lln.warnermediacdn.com/hls/live/2023174/tbswest/slate/VIDEO_0_3564000.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/sgvQzH0.png" tvg-id=".us" tvg-name="Hallmark Movies and More HD" channel-id="TBSWest.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",Hallmark Movies and More|HD 720p
+#EXTVLCOPT:network-caching=1000
+https://dai2.xumo.com/amagi_hls_data_xumo1212A-rokuhallmark/CDN/playlist.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/bFrJb6D.png" tvg-id="VH1.us" tvg-name="VH1" channel-id="VH1.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",VH1 Italy|HD 720p
+#EXTVLCOPT:network-caching=1000
+https://content.uplynk.com/channel/36953f5b6546464590d2fcd954bc89cf.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/1IeD0uo.png" tvg-id="cmt.us" tvg-name="CMT Music" channel-id="CMT.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",CMT Music|HD 720p
+#EXTVLCOPT:network-caching=1000
+http://pluto-live.plutotv.net/egress/chandler/pluto01/live/VIACBS08/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/dgSTCcc.png" tvg-id="mtv.us" tvg-name="MTV Russia" channel-id="MTV.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",MTV Russia|HD 720p
+#EXTVLCOPT:network-caching=1000
+http://mfe.cliptv.az/dash/MTV_Russian_SD.ism/playlist.mpd
+
+#EXTINF:-1 tvg-logo="https://imgur.com/EpzVunn.png" tvg-id="mtv.us" tvg-name="MTV Russia" channel-id="MTV.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",MTV|HD 720p
+#EXTVLCOPT:network-caching=1000
+http://190.60.37.69:8015/play/a00j/index.m3u8
+
+
+#EXTINF:-1 tvg-logo=".png" tvg-id="mtv.us" tvg-name="Mtv Le" channel-id="MTV.us" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA Cable",MTV Lebanon|HD 720p
+#EXTVLCOPT:network-caching=1000
+https://clvod.itworkscdn.net/mtvvod/smil:itwfcdn/mtvlebanon/1140335-WL1815w9C601Qf6.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/jg2WGvJ.png" group-title="Cartoon Netwok",Cartoon Network
+https://imgur.com/jg2WGvJ.png
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/jg2WGvJ.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://tve-live-lln.warnermediacdn.com/hls/live/2023180/toonwest/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/gJHgp46.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
+#EXTVLCOPT:network-caching=1000 
+http://myhosting.one:8080/arsenal1/arsenal1/261193
+
+#EXTINF:-1 tvg-logo="https://imgur.com/Bqx1ttw.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://playout.cdn.cartoonnetwork.com.br/playout_02/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/zg0hfdS.png" tvg-id="CartoonNetwork.us" channel-id="CartoonNetwork.us" tvg-name="CartoonNetwork.us"  channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",CN CartoonNetwork|HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://playout.cdn.cartoonnetwork.com.br/playout_03/playlist.m3u8
 
 
 
@@ -2169,20 +2181,7 @@ https://sv-canal12-canal12-live.ned.media/canal12/smil:canal12.smil/playlist.m3u
 #EXTVLCOPT:network-caching=1000
 https://5f700d5b2c46f.streamlock.net/madryntv/madryntv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://openapis.col.gob.mx/API_PU/img/logomin.jpg" group-title="Local MX",Canal 12.1 Colima | HD
-#EXTVLCOPT:network-caching=1000 
-http://190.122.96.187:8888/http/002
-#EXTINF:-1 tvg-id="" tvg-name="tvg-logo="https://cvharborfest.com/wp-content/uploads/2019/07/TELEVISA-CALIFORNIAS-300x270.png" group-title="Local MX",Canal 12 Televis Californias (XETW-TDT)| HD
-#EXTVLCOPT:network-caching=1000
-http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCjwXjnO3BGePtB7gSKEpoqA/live
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://openapis.col.gob.mx/API_PU/img/logomin.jpg" group-title="Local MX",Canal 12.1 Colima TV | HD
-#EXTVLCOPT:network-caching=1000
-https://5ca9af4645e15.streamlock.net:443/canal11/videocanal11/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://wwitv.com/tvlogos/b7091.jpg" group-title="Local MX",Canal 12.1 Televisa Sonora XHAK | HD
-#EXTVLCOPT:network-caching=1000 
-http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=MmUtSRAiUOU
 
 #EXTINF:-1 tvg-id="" tvg-country="MX" tvg-language="Spanish" tvg-logo="" group-title="Local MX",Canal 13 La Rioja | HD
 #EXTVLCOPT:network-caching=1000
