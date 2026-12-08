@@ -6,7 +6,7 @@
 #EXTM3U url-tvg=https://www.tdtchannels.com/epg/TV.xml
 
 
-#EXTINF:-1 tvg-id="wb.us" tvg-logo="https://imgur.com/zTZWAWl.png" group-title="CABLE USA",WATCHINGLIST BY WB | USA
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/zTZWAWl.png" group-title="Mx",N8| USA
 #EXTVLCOPT:network-caching=1000
 https://fl1.moveonjoy.com/Sony_Movie_Channel/index.m3u8
 
