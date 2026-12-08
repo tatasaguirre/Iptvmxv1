@@ -15,7 +15,9 @@ https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
-
+#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Mx",Canal 16.1 ZAZ|HD
+#EXTVLCOPT:network-caching=1000 
+https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://openapis.col.gob.mx/API_PU/img/logomin.jpg" group-title="Local MX",Canal 12.1 Colima | HD
