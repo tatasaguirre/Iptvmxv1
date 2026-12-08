@@ -7,6 +7,11 @@
 #EXTVLCOPT:network-caching=1000 
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
+
+#EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|Sonora
+#EXTVLCOPT:network-caching=1000 
+https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
+
 #EXTVLCOPT:network-caching=1000
 https://fl1.moveonjoy.com/Sony_Movie_Channel/index.m3u8
 
