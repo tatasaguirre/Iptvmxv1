@@ -22,27 +22,27 @@ https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w1611972
 
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/Mas6Ses.png" tvg-id="Circle.us" tvg-name="Circle TV" tvg-country="US" tvg-language="English" group-title="USAtv Cable",Channel Circle USA | HD
+#EXTINF:-1 tvg-logo="https://imgur.com/Mas6Ses.png" tvg-id="Circle.us" group-title="USAtv Cable",Channel Circle USA | HD
 #EXTVLCOPT:network-caching=1000
 https://circle-samsung.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/l8nrXcb.png" tvg-id="" tvg-name="" channel-id="" tvg-country="US" tvg-language="English" group-title="USAtv Cable",Channel Buzzr USA | HD 
+#EXTINF:-1 tvg-logo="https://imgur.com/l8nrXcb.png" tvg-id="" group-title="USAtv Cable",Channel Buzzr USA | HD 
 #EXTVLCOPT:network-caching=1000
 https://buzzrota-web.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/ymlCd6j.png" tvg-id="BratTV.us" tvg-country="US" tvg-language="English" group-title="USAtv Cable" status="online",Channel Brat TV | HD
+#EXTINF:-1 tvg-logo="https://imgur.com/ymlCd6j.png" tvg-id="BratTV.us" group-title="USAtv Cable" status="online",Channel Brat TV | HD
 #EXTVLCOPT:network-caching=1000 
 https://brat-samsung-us.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/XhmP6E0.png" tvg-id="AMGTV.us" tvg-name="AMGTV EAST" tvg-country="US" tvg-language="English" group-title="USAtv Cable",Channel AMGTV EAST USA| HD 
+#EXTINF:-1 tvg-logo="https://imgur.com/XhmP6E0.png" tvg-id="AMGTV.us" group-title="USAtv Cable",Channel AMGTV EAST USA| HD 
 #EXTVLCOPT:network-caching=1000 
 https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/iJcU7Tl.png" tvg-id="nrbtv.us" tvg-name="nrbtv.us" tvg-country="US" tvg-language="English" group-title="USAtv Cable",NRBTV USA| HD 
+#EXTINF:-1 tvg-logo="https://imgur.com/iJcU7Tl.png" tvg-id="nrbtv.us" group-title="USAtv Cable",NRBTV USA| HD 
 #EXTVLCOPT:network-caching=1000
 http://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/GSC8dCo.png" tvg-id="BlackNewsChannel.us" tvg-country="US" tvg-language="English" group-title="USAtv Cable" status="online",Channel The Grio | HD
+#EXTINF:-1 tvg-logo="https://imgur.com/GSC8dCo.png" tvg-id="BlackNewsChannel.us" group-title="USAtv Cable" status="online",Channel The Grio | HD
 #EXTVLCOPT:network-caching=1000 
 https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 
