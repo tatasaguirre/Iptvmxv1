@@ -3,7 +3,7 @@
 
 #EXTINF:-1 tvg-id=""  N8| USA
 
-#EXTINF:-1 tvg-id="8NTV.mx@SD",tvg-logo="https://i.imgur.com/7ecgGIG.png",group-title="Mx",Canal 8.1|8NTV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7ecgGIG.png" tvg-id="8NTV.mx@SD" group-title="Mx",Canal 8.1|8NTV
 #EXTVLCOPT:network-caching=1000 
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
