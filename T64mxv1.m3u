@@ -17,6 +17,7 @@ https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
 
 
+
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://openapis.col.gob.mx/API_PU/img/logomin.jpg" group-title="Local MX",Canal 12.1 Colima | HD
 #EXTVLCOPT:network-caching=1000 
 http://190.122.96.187:8888/http/002
