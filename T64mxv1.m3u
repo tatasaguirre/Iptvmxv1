@@ -1,30 +1,16 @@
 #EXTM3U url-tvg=https://iptv-org.github.io/epg/guides/mx/gatotv.com.epg.xml 
 
 
-#EXTINF:-1 tvg-logo="https://imgur.com/A8xC0HX.png" tvg-id="NRT.MX" group-title="MXtv Local",Channel 6.1 NRT-Mexico|Monclova MX
+
+
+#EXTINF:-1 tvg-logo="https://imgur.com/VO9yQAg.png" tvg-id="" tvg-name="" group-title="Peliculas Mexicanas" ",Pies de Gato|1957 HD
 #EXTVLCOPT:network-caching=1000 
-https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
+https://archive.org/details/pies-de-gato-hd/Pies%20de%20Gato%20HD.ia.mp4
 
 
-
-
-
-
-
-
-
-
-
-
-
-#
-
-
-
-
-
-
-
+#EXTINF:-1 tvg-logo="https://imgur.com/VO9yQAg.png" tvg-id="" tvg-name="" group-title="Peliculas Mexicanas" ",Pies de Gato|1957 HD 720p
+#EXTVLCOPT:network-caching=1000 
+https://ia800403.us.archive.org/6/items/pies-de-gato-hd/Pies%20de%20Gato%20HD.ia.mp4
 
 
 
@@ -9642,9 +9628,7 @@ https://archive.org/download/RobotixTheMovie1985/Robotix%20%20The%20Movie%20(198
 #EXTVLCOPT:network-caching=1000 
 https://archive.org/download/StepUp20061080pX264SciencefunMux/Step%20Up%20%282006%29%201080p%20x264%20%5bSciencefun%20Mux%5d.mp4
 
-#EXTINF:-1 tvg-logo="https://imgur.com/VO9yQAg.png" tvg-id="" tvg-name="" channel-id="" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",Elephants Dream|2006 HD 720p
-#EXTVLCOPT:network-caching=1000 
-https://archive.org/download/ElephantsDream/ed_hd_512kb.mp4
+
 
 #EXTINF:-1 tvg-logo="https://imgur.com/uLTxHlN.png" tvg-id="" tvg-name="" channel-id="" channel-number="" tvc-guide-stationid="" tvg-country="US" tvg-language="English" group-title="USA TV" status="online",Children of Men|2006 HD 720p
 #EXTVLCOPT:network-caching=1000 
