@@ -1,27 +1,28 @@
 #EXTM3U url-tvg=https://iptv-org.github.io/epg/guides/mx/gatotv.com.epg.xml 
 
 
-#EXTINF:-1  tvg-logo=https://imgur.com/1x5HFhI.png" tvg-id="DePeliculaLatinAmerica.mx@SD",De Pelicula Latin America (1080p)
+#EXTINF:-1 tvg-logo="https://imgur.com/xfleQMJ.png" tvg-id="Filmex.mx" channel-id="Filmex.mx" tvg-name="CineSony.us"  channel-number="501" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",FilMex by XUMO|HD 720p
 #EXTVLCOPT:network-caching=1000 
-http://38.19.41.46:8081/DEPELICULA/index.m3u8
+https://filmex-filmex-xumo.amagi.tv/playlist.m3u8
 
-
-
-#EXTINF:-1 tvg-logo="https://i.imgur.com/7ecgGIG.png" tvg-id="8NTV.mx@SD" group-title="Mx",Canal 8.1|8NTV
+#EXTINF:-1 tvg-logo="https://imgur.com/EgDbIoe.png" tvg-id="CineSony.us" channel-id="CineSony.us" tvg-name="Filmex.mx"  channel-number="502" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",CINE SONY|HD 720p
 #EXTVLCOPT:network-caching=1000 
-https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
+https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/cine_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/otSdOdq" tvg-id="XHUNESTDT.mx" group-title="Mx",Canal 8.1 Senal Espana|HD
+#EXTINF:-1 tvg-logo="https://imgur.com/9fAXnpA.png" tvg-id="FilmexClasico.mx" channel-id="FilmexClasico.mx" tvg-name="FilmexClasico.mx"  channel-number="503" tvc-guide-stationid="" tvg-country="LAT" tvg-language="SPANISH" group-title="LATINO TV" status="online",FilMex Clasico|HD 720p
 #EXTVLCOPT:network-caching=1000 
-https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+https://filmex-filmexclasico-xumo.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|Sonora
-#EXTVLCOPT:network-caching=1000 
-https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/8bLriqg.png" tvg-id="XHZHZTDT.mx" group-title="Mx",Canal 24.1 ZIZART|ZACATECAS HD
-#EXTVLCOPT:network-caching=1000 
-https://5ca9af4645e15.streamlock.net/zacatecas/videozacatecas/chunklist_w161197212.m3u8
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://vipotv.com/wp-content/uploads/2021/01/nrt-mexico-live-vipotv.png" group-title="Local MX",Canal 4 Saltillo | HD
+#EXTVLCOPT:network-caching=1000
+https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Local MX",Canal 4 Guanajuato | HD
+#EXTVLCOPT:network-caching=1000
+https://stream.oursnetworktv.com/latin/tvguanajuato/playlist.m3u8"
 
 
 
@@ -60,18 +61,8 @@ https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
 
 
 
-https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
 
-#EXTINF:-1 tvg-id="8NTV.mx@SD",8NTV (1080p)
-https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
-#EXTINF:-1 tvg-id="15TV.mx@SD",15TV
-https://servilive.com:3380/live/v3n6thy7glive.m3u8
-#EXTINF:-1 tvg-id="15TV.mx@SD",15TV (720p) [Not 24/7]
-https://cdn.fastocloud.com/leonel.m3u8
-#EXTINF:-1 tvg-id="AcustikTV.mx@SD",Acustik TV (720p)
-https://s5.mexside.net:1936/clientetv/clientetv/playlist.m3u8
-#EXTINF:-1 tvg-id="ADN40.mx@SD",ADN 40 (720p)
-https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
 #EXTINF:-1 tvg-id="AlcanceTV.mx@SD",Alcance TV (720p)
 https://5bf8041cb3fed.streamlock.net/AlcanceTV/AlcanceTV/playlist.m3u8
 #EXTINF:-1 tvg-id="AMXNoticias.mx@SD",AMX Noticias (720p) [Not 24/7]
@@ -2367,13 +2358,6 @@ https://5940924978228.streamlock.net/Directo3/Directo3/playlist.m3u8
 #EXTVLCOPT:network-caching=1000
 http://162.241.190.126:1935/live/canal4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://vipotv.com/wp-content/uploads/2021/01/nrt-mexico-live-vipotv.png" group-title="Local MX",Canal 4 Saltillo | HD
-#EXTVLCOPT:network-caching=1000
-https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Local MX",Canal 4 Guanajuato | HD
-#EXTVLCOPT:network-caching=1000
-https://stream.oursnetworktv.com/latin/tvguanajuato/playlist.m3u8"
 
 #EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Local MX",Canal 5 El Lider | HD
 #EXTVLCOPT:network-caching=1000
