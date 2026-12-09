@@ -11,6 +11,10 @@ http://38.19.41.46:8081/DEPELICULA/index.m3u8
 #EXTVLCOPT:network-caching=1000 
 https://60417ddeaf0d9.streamlock.net/ntv/videontv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="https://imgur.com/otSdOdq" tvg-id="XHUNESTDT.mx" group-title="Mx",Canal 8.1 Senal Espana|HD
+#EXTVLCOPT:network-caching=1000 
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/f3csYsN.png" tvg-id="telemax.mx" group-title="Mx",Canal 15.1 Telemax|Sonora
 #EXTVLCOPT:network-caching=1000 
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
@@ -50,8 +54,12 @@ https://blacknewschannel-vizio.amagi.tv/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="" tvg-id="" group-title="Mx",Canal 16.1 ZAZ|HD
+#EXTINF:-1 tvg-logo="https://imgur.com/otSdOdq" tvg-id="XHUNESTDT.mx" group-title="Mx",Canal 8.1 Senal Espana|HD
 #EXTVLCOPT:network-caching=1000 
+https://tv91.hostingnuclear.com:19360/xhunestv/xhunestv.m3u8
+
+
+
 https://cloud.fastchannel.es/mic/manifiest/hls/zaztv/zaztv.m3u8
 
 #EXTINF:-1 tvg-id="8NTV.mx@SD",8NTV (1080p)
