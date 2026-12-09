@@ -1,24 +1,18 @@
 #EXTM3U url-tvg=https://iptv-org.github.io/epg/guides/mx/gatotv.com.epg.xml 
 
 
-
-
-
-
-
-
-
-
-
-
-
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://vipotv.com/wp-content/uploads/2021/01/nrt-mexico-live-vipotv.png" group-title="Local MX",Canal 4 Saltillo | HD
-#EXTVLCOPT:network-caching=1000
+#EXTINF:-1 tvg-logo="https://imgur.com/A8xC0HX.png" tvg-id="NRT.MX" group-title="MXtv Local",Channel 6.1 NRT-Mexico|Monclova MX
+#EXTVLCOPT:network-caching=1000 
 https://59e88b197fb16.streamlock.net:4443/live/canal4/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="" group-title="Local MX",Canal 4 Guanajuato | HD
-#EXTVLCOPT:network-caching=1000
-https://stream.oursnetworktv.com/latin/tvguanajuato/playlist.m3u8"
+
+
+
+
+
+
+
+
 
 
 
